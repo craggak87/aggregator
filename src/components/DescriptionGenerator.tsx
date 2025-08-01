@@ -11,7 +11,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { generateProductDescription, GenerateProductDescriptionInput, GenerateProductDescriptionOutput } from '@/ai/flows/generate-product-descriptions';
 import { Loader2, Sparkles, Wand2 } from 'lucide-react';
-import { useToast } from './ui/use-toast';
+import { useToast } from '@/hooks/use-toast';
 
 const formSchema = z.object({
   productName: z.string().min(3, { message: 'Numele produsului este obligatoriu.' }),
